@@ -1,0 +1,14 @@
+C:\Users\HP\OneDrive\Desktop\IPC-Demo\ReceiverApp\bin\Debug\net10.0\ReceiverApp.exe
+C:\Users\HP\OneDrive\Desktop\IPC-Demo\ReceiverApp\bin\Debug\net10.0\ReceiverApp.deps.json
+C:\Users\HP\OneDrive\Desktop\IPC-Demo\ReceiverApp\bin\Debug\net10.0\ReceiverApp.runtimeconfig.json
+C:\Users\HP\OneDrive\Desktop\IPC-Demo\ReceiverApp\bin\Debug\net10.0\ReceiverApp.dll
+C:\Users\HP\OneDrive\Desktop\IPC-Demo\ReceiverApp\bin\Debug\net10.0\ReceiverApp.pdb
+C:\Users\HP\OneDrive\Desktop\IPC-Demo\ReceiverApp\obj\Debug\net10.0\ReceiverApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\OneDrive\Desktop\IPC-Demo\ReceiverApp\obj\Debug\net10.0\ReceiverApp.AssemblyInfoInputs.cache
+C:\Users\HP\OneDrive\Desktop\IPC-Demo\ReceiverApp\obj\Debug\net10.0\ReceiverApp.AssemblyInfo.cs
+C:\Users\HP\OneDrive\Desktop\IPC-Demo\ReceiverApp\obj\Debug\net10.0\ReceiverApp.csproj.CoreCompileInputs.cache
+C:\Users\HP\OneDrive\Desktop\IPC-Demo\ReceiverApp\obj\Debug\net10.0\ReceiverApp.dll
+C:\Users\HP\OneDrive\Desktop\IPC-Demo\ReceiverApp\obj\Debug\net10.0\refint\ReceiverApp.dll
+C:\Users\HP\OneDrive\Desktop\IPC-Demo\ReceiverApp\obj\Debug\net10.0\ReceiverApp.pdb
+C:\Users\HP\OneDrive\Desktop\IPC-Demo\ReceiverApp\obj\Debug\net10.0\ReceiverApp.genruntimeconfig.cache
+C:\Users\HP\OneDrive\Desktop\IPC-Demo\ReceiverApp\obj\Debug\net10.0\ref\ReceiverApp.dll
